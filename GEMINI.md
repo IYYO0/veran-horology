@@ -12,3 +12,4 @@ Aturan:
 - Aset hanya yang berlisensi jelas, catat di /ASSETS.md
 - Copy website: Bahasa Inggris, nada editorial mewah, singkat
 - Kalau ragu atau ada instruksi bertentangan, TANYA dulu
+- Layout hero asimetris (12 kolom), bukan teks tengah-tengah generik. Jam analog dibuat sendiri pakai SVG, bukan foto stok
