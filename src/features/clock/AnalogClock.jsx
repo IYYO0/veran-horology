@@ -130,9 +130,9 @@ export default function AnalogClock({ className = '' }) {
         </div>
 
         <div className="flex items-center gap-2 text-silver font-mono text-[11px] tracking-[0.12em] uppercase">
-          <span className="text-silver/80">{timeZone.replace('_', ' ')}</span>
-          <span className="text-silver/40">•</span>
-          <span className="text-bone">{formattedUtcOffset}</span>
+        <span className="text-silver">{timeZone.replace('_', ' ')}</span>
+        <span className="text-silver/80">•</span>
+        <span className="text-bone">{formattedUtcOffset}</span>
         </div>
       </div>
 
@@ -356,10 +356,10 @@ export default function AnalogClock({ className = '' }) {
             x="200"
             y="262"
             textAnchor="middle"
-            fill="#AEB7BA"
+            fill="#EAE7DF"
             style={{
               fontFamily: 'var(--font-mono)',
-              fontSize: '6.5px',
+              fontSize: '8px',
               letterSpacing: '0.2em',
             }}
           >
@@ -367,12 +367,12 @@ export default function AnalogClock({ className = '' }) {
           </text>
           <text
             x="200"
-            y="272"
+            y="273"
             textAnchor="middle"
-            fill="#526777"
+            fill="#AEB7BA"
             style={{
               fontFamily: 'var(--font-mono)',
-              fontSize: '5.5px',
+              fontSize: '7px',
               letterSpacing: '0.16em',
             }}
           >
@@ -380,12 +380,12 @@ export default function AnalogClock({ className = '' }) {
           </text>
           <text
             x="200"
-            y="366"
+            y="346"
             textAnchor="middle"
-            fill="#526777"
+            fill="#AEB7BA"
             style={{
               fontFamily: 'var(--font-mono)',
-              fontSize: '6px',
+              fontSize: '6.5px',
               letterSpacing: '0.2em',
             }}
           >
@@ -487,10 +487,10 @@ export default function AnalogClock({ className = '' }) {
       {/* Bottom Technical Readout */}
       <div className="w-full mt-3 flex items-center justify-between px-1 text-silver font-mono text-[11px] tracking-[0.12em]">
         <div className="flex items-center gap-2">
-          <span className="text-silver/50 uppercase text-[10px]">TIME</span>
+          <span className="text-silver uppercase text-[10px]">TIME</span>
           <span className="tabular-nums text-bone text-xs">{digitalTime}</span>
         </div>
-        <span className="text-silver/60 text-[10px] uppercase tracking-[0.15em]">
+        <span className="text-silver text-[10px] uppercase tracking-[0.15em]">
           CAL. VRN-01 • 4HZ
         </span>
       </div>

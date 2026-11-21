@@ -7,7 +7,7 @@ export default function Footer() {
           <p className="font-sans text-silver text-sm max-w-sm leading-relaxed">
             Independent Swiss watchmaking dedicated to mechanical permanence and uncompromising editorial design.
           </p>
-          <p className="font-mono text-xs text-copper tracking-[0.12em] uppercase">
+          <p className="font-mono text-xs text-silver tracking-[0.12em] uppercase">
             Beyond Time. Crafted to Last.
           </p>
         </div>
@@ -36,7 +36,7 @@ export default function Footer() {
         <p className="font-mono text-xs text-silver">
           © 2026 VÉRAN HOROLOGY SA. ALL RIGHTS RESERVED.
         </p>
-        <p className="font-mono text-xs text-copper tracking-[0.12em] uppercase">
+        <p className="font-mono text-xs text-silver tracking-[0.12em] uppercase">
           TIME DOES NOT WAIT. CRAFTSMANSHIP DOES.
         </p>
       </div>

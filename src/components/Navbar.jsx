@@ -46,7 +46,7 @@ export default function Navbar() {
               href={link.href}
               className="font-mono text-xs uppercase tracking-[0.12em] text-silver hover:text-bone transition-colors"
             >
-              <span className="text-copper mr-1.5">{link.num}</span>
+              <span className="text-silver mr-1.5">{link.num}</span>
               {link.name}
             </a>
           ))}

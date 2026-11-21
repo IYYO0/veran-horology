@@ -2,7 +2,7 @@ import AnalogClock from '../features/clock/AnalogClock'
 
 export default function HeroSection() {
   return (
-    <section className="relative w-full min-h-[calc(100vh-6rem)] flex flex-col justify-between px-6 sm:px-10 lg:px-16 pt-8 pb-12 max-w-7xl mx-auto">
+    <section className="relative w-full min-h-[calc(100vh-6rem)] flex flex-col justify-between px-6 pt-8 pb-12 max-w-7xl mx-auto">
       {/* 12-Column Asymmetrical Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 xl:gap-16 items-center my-auto py-6 sm:py-10">
         {/* Mobile: Order 2 | Desktop: Order 1 (7 columns) - Editorial Text Column */}
@@ -13,7 +13,7 @@ export default function HeroSection() {
               01 // THE FIRST SECOND
             </span>
             <span className="w-8 h-px bg-silver/30" />
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-silver/70">
+            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-silver">
               ATELIER GENÈVE
             </span>
           </div>
@@ -61,11 +61,11 @@ export default function HeroSection() {
         </div>
 
         <div className="flex items-center gap-4">
-          <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-silver/70">
+          <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-silver">
             SCROLL TO EXPLORE
           </span>
           <div className="w-8 h-px bg-silver/30" />
-          <span className="font-mono text-[11px] text-silver/50 tracking-[0.1em]">
+          <span className="font-mono text-[11px] text-silver tracking-[0.1em]">
             01 / 09
           </span>
         </div>
