@@ -58,3 +58,13 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #A66F4F;
 }
+
+.fade-char {
+  opacity: clamp(0, calc(1 - (var(--p, 0) - var(--t)) / var(--w)), 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-char {
+    opacity: 1;
+  }
+}
