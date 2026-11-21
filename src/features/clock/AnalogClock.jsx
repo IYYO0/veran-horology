@@ -137,7 +137,7 @@ export default function AnalogClock({ className = '' }) {
       </div>
 
       {/* Clock Instrument Housing */}
-      <div className="relative w-full aspect-square p-3 sm:p-4 border border-silver/20 bg-charcoal/40 backdrop-blur-xs flex items-center justify-center">
+      <div className="relative w-full aspect-square p-3 sm:p-4 border border-silver/20 bg-charcoal/40 backdrop-blur-xs flex items-center justify-center overflow-hidden">
         {/* Architectural registration marks at the 4 corners */}
         <span className="absolute -top-1 -left-1 w-2 h-2 border-t border-l border-silver/40" />
         <span className="absolute -top-1 -right-1 w-2 h-2 border-t border-r border-silver/40" />
@@ -147,7 +147,7 @@ export default function AnalogClock({ className = '' }) {
         {/* SVG Dial */}
         <svg
           viewBox="0 0 400 400"
-          className="w-full h-full drop-shadow-none"
+          className="relative z-10 w-full h-full drop-shadow-none"
           role="img"
           aria-label={`Analog clock showing current time ${digitalTime} in ${timeZone}`}
         >
@@ -395,7 +395,7 @@ export default function AnalogClock({ className = '' }) {
           {/* Hour Hand (Faceted Baton) */}
           <g
             style={{
-              transform: `rotate(${hourAngle}deg)`,
+              transform: `rotate(calc(${hourAngle}deg + var(--scroll-progress, 0) * 30deg))`,
               transformOrigin: '200px 200px',
               transition: 'none',
             }}
@@ -419,7 +419,7 @@ export default function AnalogClock({ className = '' }) {
           {/* Minute Hand (Slender Faceted Baton) */}
           <g
             style={{
-              transform: `rotate(${minuteAngle}deg)`,
+              transform: `rotate(calc(${minuteAngle}deg + var(--scroll-progress, 0) * 360deg))`,
               transformOrigin: '200px 200px',
               transition: 'none',
             }}
@@ -443,7 +443,7 @@ export default function AnalogClock({ className = '' }) {
           {/* Second Hand (Needle with Dead-Beat Mechanical Ticking) */}
           <g
             style={{
-              transform: `rotate(${secondDegree}deg)`,
+              transform: `rotate(calc(${secondDegree}deg + var(--scroll-progress, 0) * 180deg))`,
               transformOrigin: '200px 200px',
               transition: prefersReducedMotion
                 ? 'none'
